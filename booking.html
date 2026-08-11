@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>จองคลาสออกกำลังกาย</title>
+</head>
+
+<body>
+
+<h1>แบบฟอร์มจองคลาสออกกำลังกาย</h1>
+
+<form id="bookingForm" novalidate>
+
+  <h2>1. ข้อมูลผู้จอง</h2>
+
+  ชื่อ-นามสกุล: <input type="text" id="fullname" name="fullname"><br><br>
+  หมายเลขโทรศัพท์: <input type="tel" id="phone" name="phone"><br><br>
+  Email: <input type="email" id="email" name="email"><br><br>
+  อายุ: <input type="number" id="age" name="age"><br><br>
+
+  <h2>2. ข้อมูลการจองคลาส</h2>
+
+  เลือกคลาสออกกำลังกาย:
+  <select id="classType" name="classType">
+    <option value="" selected>กรุณาเลือกคลาส</option>
+    <option value="yoga">Yoga</option>
+    <option value="pilates">Pilates</option>
+    <option value="hiit">HIIT</option>
+    <option value="muaythai">Muay Thai</option>
+  </select><br><br>
+
+  วันที่ต้องการเข้าเรียน: <input type="date" id="classDate" name="classDate"><br><br>
+
+  ช่วงเวลา:
+  <select id="timeSlot" name="timeSlot">
+    <option value="" selected>เลือกช่วงเวลา</option>
+    <option value="09:00-10:30">09:00–10:30</option>
+    <option value="10:30-12:00">10:30–12:00</option>
+    <option value="13:00-14:30">13:00–14:30</option>
+    <option value="16:00-17:30">16:00–17:30</option>
+  </select><br><br>
+
+  ประสบการณ์ในการออกกำลังกาย:<br>
+  <input type="radio" name="experience" value="none"> ไม่เคยเข้าคลาสมาก่อน<br>
+  <input type="radio" name="experience" value="little"> มีประสบการณ์เล็กน้อย<br>
+  <input type="radio" name="experience" value="regular"> ออกกำลังกายรูปแบบนี้เป็นประจำ<br><br>
+
+  ข้อจำกัดในการออกกำลังกาย / ข้อความเพิ่มเติม:<br>
+  <textarea id="notes" name="notes" rows="4" cols="40"></textarea><br><br>
+
+  <input type="checkbox" id="confirm" name="confirm"> ข้าพเจ้ายืนยันว่าข้อมูลที่กรอกเป็นความจริง และเข้าใจว่าการส่งแบบฟอร์มนี้ยังไม่ถือเป็นการยืนยันสิทธิ์เข้าเรียน<br><br>
+
+  <button type="submit">ส่งแบบฟอร์มจอง</button>
+
+</form>
+
+<p style="text-align:center;">6631365021 Inthawut Vongjitvuttikrai</p>
+
+<script src="booking.js"></script>
+
+</body>
+</html>
